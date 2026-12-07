@@ -1,4 +1,4 @@
-# Perbandingan ALgoritma Linear Search dan Binary Search #
+# Perbandingan Algoritma Linear Search dan Binary Search #
 ## Kelompok 1 ##
 
 |No|Nama|NIM|
